@@ -1,0 +1,114 @@
+{
+  "schema": "palimbit-component-release-review-v1",
+  "date": "2026-11-12",
+  "component": "palimDriveSound",
+  "baseline_revision": "34b4a10dba01745fd8317555fa45eb589b5216d5",
+  "branch": "review/release-readiness-20261112",
+  "tests_passed": true,
+  "tests": [
+    {
+      "id": "review-all/summary.json",
+      "passed": true,
+      "result_sha256": "22b6c1330b1bcf2a0488138c2e312c0f9db9d0d83d309b245418ee7e6c2070bc",
+      "observations": [
+        {
+          "suite": "pcm",
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "passed": true,
+            "samples_checked": 72000,
+            "rate": 12000,
+            "floppy_events": 934,
+            "HD_events": 684,
+            "peak": 280,
+            "volume_pairs": 16,
+            "exact_event_replay": true,
+            "mute_reset_restart_checked": true,
+            "physical_audio_tested": false
+          }
+        },
+        {
+          "suite": "steps",
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "passed": true,
+            "SRT_profiles": 16,
+            "checks": 3986464,
+            "events": 320,
+            "latched_SRT": true,
+            "two_drives": true
+          }
+        },
+        {
+          "suite": "pcm-tail",
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "passed": true,
+            "floppy_samples": 512,
+            "HD_samples": 256,
+            "nonzero_last_sample_checked": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "asset-reproduction.json",
+      "passed": true,
+      "result_sha256": "57dfd569cfb2fd952eaebf09ed14d2d2e4dfc495b8e746770e79920b66d1017c"
+    },
+    {
+      "id": "negative-gain/summary.json",
+      "passed": true,
+      "result_sha256": "6e3b4c1b53de61180529ee46753e027b425f399692d365ebf209d07e9e5e546e",
+      "observations": [
+        {
+          "suite": "pcm",
+          "negative": "gain",
+          "passed": true,
+          "observation": null
+        }
+      ]
+    },
+    {
+      "id": "negative-step-latch/summary.json",
+      "passed": true,
+      "result_sha256": "bb726ff7dbb00e00bd87f7b386ae11554fee0b577f472ca3101ef88e37b8bb49",
+      "observations": [
+        {
+          "suite": "steps",
+          "negative": "step-latch",
+          "passed": true,
+          "observation": null
+        }
+      ]
+    },
+    {
+      "id": "negative-pcm-tail-drop/summary.json",
+      "passed": true,
+      "result_sha256": "8b25c4950e78a6aea3c7aa6a6caaf633a56a6c5a752c4ee94e450d89bbe38b19",
+      "observations": [
+        {
+          "suite": "pcm-tail",
+          "negative": "pcm-tail-drop",
+          "passed": true,
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "finding": "Authored last-address impulses exposed dropped final PCM samples hidden by stock fade-to-zero tables. Corrected one-shot termination to emit all 512/256 samples. Assets, gains and clock are unchanged.",
+  "implementation_fidelity": "Licensed recorded acoustic effect, not certified original PC1512 mechanism or individual head-step recordings. Audio never feeds controller timing.",
+  "validation_confidence": "bounded standalone coverage; see exact results",
+  "real_hardware_evidence": "retained manufacturer/development references, no new captures",
+  "coverage": "72000 exact PCM samples, 16 volume pairs; 3986464 step checks across 16 SRT values; nonzero final-sample oracle; three compiled negatives; all three HEX assets reproduce byte for byte.",
+  "optimization_assessment": "Study scheduled ROM-port sharing inside the 4000-clock sample interval only with retrigger/latency equivalence and a fit. No LE or M9K saving claimed.",
+  "primary_recommendation": "correct incrementally",
+  "new_full_core_fit": false,
+  "consumer_pins_changed": false,
+  "physical_hardware_tested": false,
+  "published": false,
+  "ARM_flash_SD_changed": false
+}

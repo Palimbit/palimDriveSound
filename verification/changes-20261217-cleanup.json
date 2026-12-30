@@ -1,0 +1,66 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-17",
+  "component": "palimDriveSound",
+  "baseline_revision": "e89791c3edd6cfed1996cc121997cc184da2a81d",
+  "summary": "Release cleanup: comments, source headers and interface wording. Behaviour, ports, parameters and sound tables unchanged; the full test suite and the four negative controls pass before and after.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": false,
+  "files": {
+    "docs/interface.md": {
+      "before_sha256": "343cab492029fe95fe834ed6143814dfbf2e03588bd1b931e9f9d6988c584659",
+      "after_sha256": "a711d5c7335bb731aeea540c193e7e0c69d428850d79318c0e8915721b464d46",
+      "reason": "Wording, encoding and spacing fixes; no contract change."
+    },
+    "rtl/palim_drive_sound_floppy.sv": {
+      "before_sha256": "9dc59c0fc993e8c5a6487c99bf90945d67345a7db2e2412b73ae4db5185459c8",
+      "after_sha256": "b67980f885162fabda7e8329f7363761a8300c9184ace62efa3966825cb441bf",
+      "reason": "Comments and copyright header only; no logic change (one internal wire renamed)."
+    },
+    "rtl/palim_drive_sound_pcm.sv": {
+      "before_sha256": "e8e88f7b823bc09f8cbd0e4f4c62b09254e7496aa45ab6a0afe168d85ded7e48",
+      "after_sha256": "18ef9ed3acd1f59d05f638b1475b33de0f8fcb9e30dba230c13e4124bcbfd7a2",
+      "reason": "Comments and copyright header only; no logic change (one internal wire renamed)."
+    },
+    "rtl/palim_fdc765_step_events.sv": {
+      "before_sha256": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+      "after_sha256": "491ffd26aec4a9dd31139760cd9a3cafc99179c9885fe4f3e0d111a845b89197",
+      "reason": "Comments and copyright header only; no logic change (one internal wire renamed)."
+    },
+    "sim/drive_sound_test.cpp": {
+      "before_sha256": "12a84f3f4ee2bac83192e411c4eaa049801513394402fb85c2e190b648f15062",
+      "after_sha256": "58cecf49eb770d1409683eea1720fc9ff98cadeb43b5e36b33ead4a558eb0b35",
+      "reason": "Copyright header line."
+    },
+    "sim/drive_type_test.cpp": {
+      "before_sha256": "35417ec1a16ebc6cf357fcedb5229b0fe6ecc02e0663142488d94629fb3564c8",
+      "after_sha256": "33e744a4e6aef63c25c85b30d1877bd4f8ca2e4e5d49ddfc4412495d9bd08f77",
+      "reason": "Copyright header line."
+    },
+    "sim/pcm_tail_test.cpp": {
+      "before_sha256": "73b763adaca5b39d45c441734d23931971d56c0fb5b4cbdfa5c473f62cbe1e3f",
+      "after_sha256": "048e6aea64990e1d3e45d9b09c237cea57993c217a259255960f77eac7fc71c3",
+      "reason": "Copyright header line."
+    },
+    "sim/step_events_test.cpp": {
+      "before_sha256": "1bfa1b67279fddb5e8b9ec003e596877ffa902516c209d5e4d88692a34785fcc",
+      "after_sha256": "0b56f05e0bfef2e06944d4439413a1716c98a090eea3d292d8940b2b83a0a637",
+      "reason": "Copyright header line."
+    },
+    "tools/check_release.py": {
+      "before_sha256": "589a60211a11248258a9c61b8ee8145aa2ef499cac0a0ed3138f10146f3171f6",
+      "after_sha256": "8620ad8fb47461641867d3d4bbbfba210c4c0338c671f78125fc3e08500aeb63",
+      "reason": "Copyright header line."
+    },
+    "tools/make_assets.py": {
+      "before_sha256": "6527cc21ac5cad2d2d829b6f6375a6a12113d20b002a2366c9b6260b2026541b",
+      "after_sha256": "2eea4c3ec7f9e32a76792e3cfbd4fada4d4956fb1ae34c0762ae68a1c7ad673c",
+      "reason": "Copyright header line."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "7516ae9c1167381c8138cd4d37ba52b817a7ecb0d6353deed36c51a45309fe3b",
+      "after_sha256": "de78c6b1297cdc9227238d8a29acd7fe40c8761c2ae105c54123ac652fc3c81e",
+      "reason": "Copyright header line."
+    }
+  }
+}

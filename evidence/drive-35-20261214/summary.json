@@ -1,0 +1,209 @@
+{
+  "schema": "palimbit-component-tests-v1",
+  "component": "palimDriveSound",
+  "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+  "passed": true,
+  "physical_hardware_validated": false,
+  "firmware_used": false,
+  "tests": [
+    {
+      "suite": "pcm",
+      "parameters": {},
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "samples_checked": 72000,
+        "rate": 12000,
+        "floppy_events": 934,
+        "HD_events": 684,
+        "peak": 280,
+        "volume_pairs": 16,
+        "exact_event_replay": true,
+        "mute_reset_restart_checked": true,
+        "physical_audio_tested": false
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/drive_sound_test.cpp": "12a84f3f4ee2bac83192e411c4eaa049801513394402fb85c2e190b648f15062",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "b11afca583e1eff216f0d8f2de30bf7feae65f0d119b656b25ee3165cd0d0cbe"
+    },
+    {
+      "suite": "pcm-525-drives",
+      "parameters": {
+        "SET_525": 1,
+        "SET_35": 0
+      },
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "SET_525": 1,
+        "SET_35": 0,
+        "samples_checked": 40000,
+        "steps_525": 919,
+        "steps_35": 0,
+        "motor_frames_525": 31500,
+        "motor_frames_35": 0,
+        "peak": 348,
+        "exact_event_replay": true,
+        "physical_audio_tested": false
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/drive_type_test.cpp": "35417ec1a16ebc6cf357fcedb5229b0fe6ecc02e0663142488d94629fb3564c8",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "259f69e69861ed8cf79aa31c51f3e1cd1694dff5e26a85d0a04d37a26978f7da"
+    },
+    {
+      "suite": "pcm-35",
+      "parameters": {
+        "SET_525": 0,
+        "SET_35": 1
+      },
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "SET_525": 0,
+        "SET_35": 1,
+        "samples_checked": 40000,
+        "steps_525": 0,
+        "steps_35": 919,
+        "motor_frames_525": 0,
+        "motor_frames_35": 31500,
+        "peak": 336,
+        "exact_event_replay": true,
+        "physical_audio_tested": false
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/drive_type_test.cpp": "35417ec1a16ebc6cf357fcedb5229b0fe6ecc02e0663142488d94629fb3564c8",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "d9d2d978013b69078e3aab7612d903d5a7158330d84d93cafc055b43a66fa5d0"
+    },
+    {
+      "suite": "pcm-both",
+      "parameters": {
+        "SET_525": 1,
+        "SET_35": 1
+      },
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "SET_525": 1,
+        "SET_35": 1,
+        "samples_checked": 40000,
+        "steps_525": 565,
+        "steps_35": 358,
+        "motor_frames_525": 24000,
+        "motor_frames_35": 17500,
+        "peak": 448,
+        "exact_event_replay": true,
+        "physical_audio_tested": false
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/drive_type_test.cpp": "35417ec1a16ebc6cf357fcedb5229b0fe6ecc02e0663142488d94629fb3564c8",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "128e0abe2085c3f6914588dde6ef072af25c01bfe169963b3f0a07378abf4a87"
+    },
+    {
+      "suite": "steps",
+      "parameters": {},
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "SRT_profiles": 16,
+        "checks": 3986464,
+        "events": 320,
+        "latched_SRT": true,
+        "two_drives": true,
+        "per_drive_events": true
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/step_events_test.cpp": "1bfa1b67279fddb5e8b9ec003e596877ffa902516c209d5e4d88692a34785fcc",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "af683a730537c89ec4c4d3d551f72e6d0660fae5393c3396d9c825307795c975"
+    },
+    {
+      "suite": "pcm-tail",
+      "parameters": {},
+      "negative": null,
+      "passed": true,
+      "observation": {
+        "passed": true,
+        "floppy_samples": 512,
+        "HD_samples": 256,
+        "nonzero_last_sample_checked": true
+      },
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/pcm_tail_test.cpp": "73b763adaca5b39d45c441734d23931971d56c0fb5b4cbdfa5c473f62cbe1e3f",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "sim/assets/tail/floppy.hex": "c33f30b75b8c7c5d5a798b0c9675a16e8c07762a4bfeca7d791748a97029a32c",
+        "sim/assets/tail/hd.hex": "4f394f8d3b12228e08bfa0a52a1553228021afa187006f47e46eb83edadbf28f",
+        "sim/assets/tail/motor.hex": "601757d17bf3da2de13063b8d20db53b8b96cab5bdf52ca6461cfffd60f638d5"
+      },
+      "result_sha256": "bd0e87d0f653f3571d407c145cf9269b1b6e26c3b10967bee598c2524cfdeceb"
+    }
+  ]
+}

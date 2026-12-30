@@ -1,0 +1,73 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-11-12",
+  "baseline_revision": "34b4a10dba01745fd8317555fa45eb589b5216d5",
+  "original_intake_records_unchanged": true,
+  "changes": {
+    "component.json": {
+      "before_sha256": "058605036ab3f10eaa3412636f5e913971dd7ffeccb1728dc94f4298db7f2524",
+      "after_sha256": "3ee419745c164ae6f40a46b37d8e8b2ea9fa11829903e9dcc858c0f8bbd019eb",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "README.md": {
+      "before_sha256": "18af713b8642e544ab640c6c77bc0f6ef8a558d9dfdda9d3626025308b6495a0",
+      "after_sha256": "eba51c6e57cac1ed9b0236b057d40f320ace25dcf5638572384c232179eaf861",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/interface.md": {
+      "before_sha256": "0fb6e39977c44ef52be97d40f26aeb9b20fc1d1c5d06cf7984c4d8c7968015b3",
+      "after_sha256": "ea51a1dd44bd45b4a06c71b36269ea6d1958147b77e62af6edeb7d6cfdbc50d9",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/release-review.md": {
+      "before_sha256": null,
+      "after_sha256": "348eab26984ce0ff79a3a5962d9242fe770119bdb76ce7c63d2343e632281af2",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "rtl/drive_sound_pcm.sv": {
+      "before_sha256": "a22cc6476366fede769814773d94462e889cfc057887a27709251fdd93d02783",
+      "after_sha256": "0522fb3698ff271bdeee5776a3755eb2dac01ea2592eb85e88c5099cb5a0f66c",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/drive_sound_test.cpp": {
+      "before_sha256": "b4012f2ab048821386815db4ea505066e9299124bab31edd528585a968b44a03",
+      "after_sha256": "cc592a42d77a7ad1926d12bf752d434a962fac533092cf6ee7872be187484764",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/pcm_tail_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "fdaa16c5a43c3b7b536594b37efc027c35272ff16a6f0215d53dc10a45aeb85a",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_release.py": {
+      "before_sha256": null,
+      "after_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_tests.py": {
+      "before_sha256": "32dcd0a525b176ad1b59d5937cbfbc6b8a7bfa6439dfb26bc79b4b67b4c7255e",
+      "after_sha256": "858f98628901b40a49de13fbc2bd75e0ebe35e4e0a625d8f7bcc04d10236f907",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/assets/tail/floppy.hex": {
+      "before_sha256": null,
+      "after_sha256": "c33f30b75b8c7c5d5a798b0c9675a16e8c07762a4bfeca7d791748a97029a32c",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/assets/tail/hd.hex": {
+      "before_sha256": null,
+      "after_sha256": "4f394f8d3b12228e08bfa0a52a1553228021afa187006f47e46eb83edadbf28f",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/assets/tail/motor.hex": {
+      "before_sha256": null,
+      "after_sha256": "601757d17bf3da2de13063b8d20db53b8b96cab5bdf52ca6461cfffd60f638d5",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "evidence/review-20261112/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "d53cd6b168c9d369f3f9d97289ec28a0db2474c5cd9890925f077c1e81db8b4e",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    }
+  }
+}

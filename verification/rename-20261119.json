@@ -1,0 +1,164 @@
+{
+  "schema": "palimbit-identifier-rename-v1",
+  "date": "2026-11-19",
+  "component": "palimDriveSound",
+  "baseline_revision": "09c4a531c4e3a35fd4bf32d6af43523492cb5840",
+  "reason": "Owner decision: Palimbit modules carry the palim_ prefix. Clean cut, no compatibility alias.",
+  "substitutions": [
+    [
+      "drive_sound_pcm",
+      "palim_drive_sound_pcm"
+    ],
+    [
+      "fdc765_step_events",
+      "palim_fdc765_step_events"
+    ],
+    [
+      "SPDX-License-Identifier: MIT",
+      "SPDX-License-Identifier: GPL-3.0-or-later"
+    ]
+  ],
+  "license_change": {
+    "from": "MIT (placeholder header not chosen by the owner)",
+    "to": "GPL-3.0-or-later",
+    "basis": "Owner statement, 2026-11-19: no license had been decided during private development; everything the owner authors is released as GPL-3.0-or-later. No MIT copy was distributed.",
+    "not_changed": "Audio assets and their sources keep CC-BY-4.0 (Andres del Campo, RetroDriveSounds) and GPL-3.0-or-later (Marco Bortolin, IBMulator); their bytes are unchanged.",
+    "copyright_notice": "Copyright (c) 2026 rtzor (Palimbit), replacing the generic \"PC1512 FPGA contributors\"."
+  },
+  "added": {
+    "tools/rename_record.py": "81d9b400218d42814826544c80a4456002ac60b0d871c94d829472195352e97c"
+  },
+  "removed": {},
+  "historical_records_sha256": {
+    "LICENSES/GPL-3.0-or-later.txt": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "LICENSES/RetroDriveSounds-NOTICE.md": "9b1d4289ed973ea99a5909a2cb6f786397b80586fcd68ce0c53ef7c86681fc82",
+    "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+    "assets/ATTRIBUTION.txt": "d3ec6ed33a16bb388481fdd22727b7020aff9eaf178fac58b85f971ff7ef102f",
+    "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+    "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+    "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+    "assets/recipe.json": "cb3c312801ad25276bcb109de7a42118ea7434243bb7dd291ca10d1c5249711b",
+    "assets/source/ibmulator/AUTHORS": "f37774385018aef1d6970fc3aeb5ecafca71eaaf1c9aec794a320d8af4209375",
+    "assets/source/ibmulator/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "assets/source/ibmulator/README.md": "75af1c3d22727e79814fd5f1f07a91d73d6cbd5ba1a783fe11359e505985b024",
+    "assets/source/ibmulator/drive_seek.wav": "5d02b0bddf013fd48b1f9932653ed3301cc9cb903f6c5b43f5c4f6e6e3a5f680",
+    "assets/source/provenance.json": "07f2866c196a9489614434d67de8d921f38b4f526f42a572cfd2fe41cf33daf1",
+    "assets/source/retro/486_ami_bios_post_test_no_disk_1.wav": "1fcd489a2b5aeefec59698b0e93c29b7080f0f47db0237e1e4d483b8ed200a44",
+    "assets/source/retro/LICENSE.md": "9b1d4289ed973ea99a5909a2cb6f786397b80586fcd68ce0c53ef7c86681fc82",
+    "assets/source/retro/README.md": "60f97b8c89a746cbed6010920b7843e013a04d1395692f0a8756979a3e2edfa2",
+    "assets/source/retro/directory_1.wav": "aa08f615be96e02479e806f984adfde50ece3c43ec5147c813b33df42753681a",
+    "docs/release-review.md": "348eab26984ce0ff79a3a5962d9242fe770119bdb76ce7c63d2343e632281af2",
+    "evidence/extraction-20261111.json": "c62008514aab879a024d506fdff5dd0ea95f035904362bb6407577aa6b82b947",
+    "evidence/review-20261112/summary.json": "d53cd6b168c9d369f3f9d97289ec28a0db2474c5cd9890925f077c1e81db8b4e",
+    "sim/assets/tail/floppy.hex": "c33f30b75b8c7c5d5a798b0c9675a16e8c07762a4bfeca7d791748a97029a32c",
+    "sim/assets/tail/hd.hex": "4f394f8d3b12228e08bfa0a52a1553228021afa187006f47e46eb83edadbf28f",
+    "sim/assets/tail/motor.hex": "601757d17bf3da2de13063b8d20db53b8b96cab5bdf52ca6461cfffd60f638d5",
+    "verification/maintenance-20261112.json": "a31b2df80b2f2a416a37a2e8e96af91c3cea3e0e17841d493e1fd2ed3ea9c38c"
+  },
+  "files": {
+    ".gitignore": {
+      "previous_path": ".gitignore",
+      "before_sha256": "8ccf360811b830e690907d26785bcf84e18819ae3816bfe02fd53b94356df405",
+      "after_sha256": "ff977dafbdc95b73a172f7cbb26d4a9dbb5d1213813d63e7742bba735e914c3b",
+      "kind": "edited",
+      "reason": "Ignores the local .dide editor directory."
+    },
+    "LICENSE": {
+      "previous_path": "LICENSE",
+      "before_sha256": "927ff83da6b35e6bc15d1e5eb4d1a76c5707d90b6fe1d631a90414424828e8a3",
+      "after_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "kind": "license-text-replaced",
+      "reason": "Replaced by the GPL-3.0-or-later text."
+    },
+    "NOTICE.md": {
+      "previous_path": "NOTICE.md",
+      "before_sha256": "c51b5eb517cf378cce83118281586ac5665dafa107f228e6a51019eb67a5b7ed",
+      "after_sha256": "aa9f9806673627b3a127627c550802c51126207d3a519eda9f8b97b0ea68963e",
+      "kind": "edited",
+      "reason": "Copyright holder and license history; asset credits unchanged."
+    },
+    "README.md": {
+      "previous_path": "README.md",
+      "before_sha256": "eba51c6e57cac1ed9b0236b057d40f320ace25dcf5638572384c232179eaf861",
+      "after_sha256": "cfdcad7752647ec80462a3851efba1d1fafb36b13623e1870f6a60fd34f8bc76",
+      "kind": "edited",
+      "reason": "Rewritten in plain language with the new names, license and experimental notes."
+    },
+    "component.json": {
+      "previous_path": "component.json",
+      "before_sha256": "3ee419745c164ae6f40a46b37d8e8b2ea9fa11829903e9dcc858c0f8bbd019eb",
+      "after_sha256": "b043a0beffd47e865bc1be9307d7e6ed7ec57fcb8b8115cb04ed14c38e8cd84e",
+      "kind": "edited",
+      "reason": "New module names, file paths and license statement."
+    },
+    "docs/interface.md": {
+      "previous_path": "docs/interface.md",
+      "before_sha256": "ea51a1dd44bd45b4a06c71b36269ea6d1958147b77e62af6edeb7d6cfdbc50d9",
+      "after_sha256": "38223a8389e20dc587e366af5ddaa781a26b54e2403445278a1e395a33f6c2b2",
+      "kind": "edited",
+      "reason": "New module names; drops the placeholder license word."
+    },
+    "rtl/all.f": {
+      "previous_path": "rtl/all.f",
+      "before_sha256": "453e75f4c9036f77feb438bccba3aa7c774ac91f3641f93af306392a68831468",
+      "after_sha256": "2a113774ccffc6037fabec2493238fcb8dc506266f99c009efa3f3f6867fea4f",
+      "kind": "identifier-substitution"
+    },
+    "rtl/native.f": {
+      "previous_path": "rtl/native.f",
+      "before_sha256": "453e75f4c9036f77feb438bccba3aa7c774ac91f3641f93af306392a68831468",
+      "after_sha256": "2a113774ccffc6037fabec2493238fcb8dc506266f99c009efa3f3f6867fea4f",
+      "kind": "identifier-substitution"
+    },
+    "rtl/palim_drive_sound_pcm.sv": {
+      "previous_path": "rtl/drive_sound_pcm.sv",
+      "before_sha256": "0522fb3698ff271bdeee5776a3755eb2dac01ea2592eb85e88c5099cb5a0f66c",
+      "after_sha256": "02c7ffc63edeafb9e0f7b568029e9b11dcce586380e433e70429ba13cce1b785",
+      "kind": "identifier-substitution"
+    },
+    "rtl/palim_fdc765_step_events.sv": {
+      "previous_path": "rtl/fdc765_step_events.sv",
+      "before_sha256": "7f47a5f640181fb9dda2672818291721b01f52b9725a25cfb69e7dbe443c18f3",
+      "after_sha256": "7c93562b2c091f267b4dc43f2a0c6b089c2f4dabb843938c559c2faf15c9056b",
+      "kind": "identifier-substitution"
+    },
+    "sim/drive_sound_test.cpp": {
+      "previous_path": "sim/drive_sound_test.cpp",
+      "before_sha256": "cc592a42d77a7ad1926d12bf752d434a962fac533092cf6ee7872be187484764",
+      "after_sha256": "12a84f3f4ee2bac83192e411c4eaa049801513394402fb85c2e190b648f15062",
+      "kind": "identifier-substitution"
+    },
+    "sim/pcm_tail_test.cpp": {
+      "previous_path": "sim/pcm_tail_test.cpp",
+      "before_sha256": "fdaa16c5a43c3b7b536594b37efc027c35272ff16a6f0215d53dc10a45aeb85a",
+      "after_sha256": "73b763adaca5b39d45c441734d23931971d56c0fb5b4cbdfa5c473f62cbe1e3f",
+      "kind": "identifier-substitution"
+    },
+    "sim/step_events_test.cpp": {
+      "previous_path": "sim/step_events_test.cpp",
+      "before_sha256": "2a21983371a79dd89739d6dd5799fc2929d32ee33826037c77579f08298f3eb0",
+      "after_sha256": "66b62b0bb04ff8d06815c24d2ac448fd65fe03258ccac94b20fd832a9944d576",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_release.py": {
+      "previous_path": "tools/check_release.py",
+      "before_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "after_sha256": "4ca0d9129c2b53f4cc9c546c6ebce4f5860819ee0c38746a5c4930ebb9de0bdb",
+      "kind": "edited",
+      "reason": "Follows the rename record; GPL-3.0-or-later."
+    },
+    "tools/make_assets.py": {
+      "previous_path": "tools/make_assets.py",
+      "before_sha256": "c382eac31f6cede6262b91505dc2cab9f132569919bfa548145eb02f5116e70b",
+      "after_sha256": "59d27b6013d9df3bcaa2fd41a8cd42af7dbcba966fef6deb7ae12b768d4e7d25",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_tests.py": {
+      "previous_path": "tools/run_tests.py",
+      "before_sha256": "858f98628901b40a49de13fbc2bd75e0ebe35e4e0a625d8f7bcc04d10236f907",
+      "after_sha256": "f6c6c7331553c984c70deb599ead51a907faab4414fed66e1389688634ac918a",
+      "kind": "edited",
+      "reason": "Placeholder MIT header replaced by GPL-3.0-or-later, copyright rtzor (Palimbit)."
+    }
+  }
+}

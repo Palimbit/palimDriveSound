@@ -1,0 +1,119 @@
+{
+  "schema": "palimbit-fpga-component-v1",
+  "name": "palimDriveSound",
+  "license": "GPL-3.0-or-later; audio assets keep CC-BY-4.0 and GPL-3.0-or-later with their authors' credits",
+  "rtl": {
+    "native": [
+      "rtl/palim_drive_sound_pcm.sv",
+      "rtl/palim_drive_sound_floppy.sv",
+      "rtl/palim_fdc765_step_events.sv"
+    ],
+    "all": [
+      "rtl/palim_drive_sound_pcm.sv",
+      "rtl/palim_drive_sound_floppy.sv",
+      "rtl/palim_fdc765_step_events.sv"
+    ]
+  },
+  "assets": [
+    "assets/floppy.hex",
+    "assets/hd.hex",
+    "assets/motor.hex",
+    "assets/floppy35.hex",
+    "assets/motor35.hex"
+  ],
+  "tests": {
+    "pcm": {
+      "top": "palim_drive_sound_pcm",
+      "cpp": "sim/drive_sound_test.cpp",
+      "parameters": {}
+    },
+    "pcm-525-drives": {
+      "top": "palim_drive_sound_pcm",
+      "cpp": "sim/drive_type_test.cpp",
+      "parameters": {
+        "SET_525": 1,
+        "SET_35": 0
+      },
+      "defines": {
+        "SET_525": 1,
+        "SET_35": 0
+      }
+    },
+    "pcm-35": {
+      "top": "palim_drive_sound_pcm",
+      "cpp": "sim/drive_type_test.cpp",
+      "parameters": {
+        "SET_525": 0,
+        "SET_35": 1
+      },
+      "defines": {
+        "SET_525": 0,
+        "SET_35": 1
+      }
+    },
+    "pcm-both": {
+      "top": "palim_drive_sound_pcm",
+      "cpp": "sim/drive_type_test.cpp",
+      "parameters": {
+        "SET_525": 1,
+        "SET_35": 1
+      },
+      "defines": {
+        "SET_525": 1,
+        "SET_35": 1
+      }
+    },
+    "steps": {
+      "top": "palim_fdc765_step_events",
+      "cpp": "sim/step_events_test.cpp",
+      "parameters": {}
+    },
+    "pcm-tail": {
+      "top": "palim_drive_sound_pcm",
+      "cpp": "sim/pcm_tail_test.cpp",
+      "parameters": {},
+      "assets": [
+        "sim/assets/tail/floppy.hex",
+        "sim/assets/tail/hd.hex",
+        "sim/assets/tail/motor.hex"
+      ]
+    }
+  },
+  "negative_controls": {
+    "gain": {
+      "suite": "pcm",
+      "path": "rtl/palim_drive_sound_pcm.sv",
+      "old": "2:gain=wide <<< 2;",
+      "new": "2:gain=wide <<< 1;",
+      "expected": "PCM replay differs"
+    },
+    "step-latch": {
+      "suite": "steps",
+      "path": "rtl/palim_fdc765_step_events.sv",
+      "old": "remaining[i]<=reload[i]",
+      "new": "remaining[i]<=15-srt",
+      "expected": "step event timing"
+    },
+    "step-rate": {
+      "suite": "steps",
+      "path": "rtl/palim_fdc765_step_events.sv",
+      "old": "rate_500?11'd999:11'd1999",
+      "new": "11'd1999",
+      "expected": "step event timing"
+    },
+    "pcm-tail-drop": {
+      "suite": "pcm-tail",
+      "path": "rtl/palim_drive_sound_floppy.sv",
+      "old": "if(f_index==0)",
+      "new": "if(f_index==511)",
+      "expected": "complete PCM tail at frame 511"
+    },
+    "drive-type": {
+      "suite": "pcm-both",
+      "path": "rtl/palim_drive_sound_pcm.sv",
+      "old": "(drive_35 | {2{!SET_525}})",
+      "new": "(~drive_35 | {2{!SET_525}})",
+      "expected": "PCM replay differs"
+    }
+  }
+}

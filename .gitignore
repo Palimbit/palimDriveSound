@@ -1,0 +1,8 @@
+/build/
+/.dide/
+__pycache__/
+*.vcd
+*.fst
+*.rbf
+*.sof
+*.pcm

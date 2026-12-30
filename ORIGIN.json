@@ -1,0 +1,87 @@
+{
+  "schema": "palimbit-drive-sound-origin-v1",
+  "date": "2026-11-11",
+  "source_worktree": "pc1512-z8086-evaluation",
+  "source_branch": "research/amstrad-pc1512-z8086-evaluation",
+  "working_snapshot": true,
+  "source_PCM": {
+    "path": "rtl/experimental/pc1512_drive_pcm_volume.sv",
+    "sha256": "59fe823b80ce9e997fb21ea11a97337327c4df550342d709338546101232aeb0",
+    "extracted_sha256": "a22cc6476366fede769814773d94462e889cfc057887a27709251fdd93d02783",
+    "transform": "Module name only; normalize line endings to LF"
+  },
+  "source_observer": {
+    "path": "rtl/system/pc1512_floppy_noise_steps.sv",
+    "sha256": "83245b782f28442c1bbb7ab824cbb3a023309e06d39ea705aa01fcba29b40294",
+    "extracted_sha256": "7f47a5f640181fb9dda2672818291721b01f52b9725a25cfb69e7dbe443c18f3",
+    "transform": "Module name only; normalize line endings to LF"
+  },
+  "active_PC1512_fit": {
+    "path": "build/menu-sidi-20261111-r1",
+    "PCM_sha256": "967b25f647d06b465e1679184ff875dbfcf4fde1ebda9293e3eea20efa94172e"
+  },
+  "PCM_test_source": {
+    "path": "build/drive-volume-20261030/unit/source-snapshot/drive_volume_test.cpp",
+    "sha256": "96568cbc7bd8d0bc7aaa4ab213327fc0128a9fca585bb6f4267556be96990613",
+    "transform": "Generated Verilator class name only"
+  },
+  "standalone_launcher_source": {
+    "component": "Palimbit/palimXEBEC-XT",
+    "revision": "fe22b59719891ae56b01ff64f5174f3fc63d5de9",
+    "path": "tools/run_tests.py",
+    "license": "MIT",
+    "adaptation": "Copy component PCM tables into the test run directory"
+  },
+  "asset_recipe": {
+    "sample_rate": 12000,
+    "FIR_taps": 96,
+    "cutoff_Hz": 4800,
+    "floppy_window_start_frame_48k": 42405,
+    "floppy_window_start_seconds": 0.8834375,
+    "floppy_envelope": "exp(-i/110),2sample attack,16sample fadeout",
+    "motor_start_seconds": 3.2,
+    "motor_crossfade_samples": 64,
+    "source_intake_sha256": "07f2866c196a9489614434d67de8d921f38b4f526f42a572cfd2fe41cf33daf1",
+    "records": {
+      "floppy": {
+        "samples": 512,
+        "bits": 7,
+        "peak": 52,
+        "sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "RMS_PCM": 7.065403164363659,
+        "WAV_sha256": "13edadef8836780b5e0845a97c693b03a47e5f3a6a80839c837f097762f695f5"
+      },
+      "hd": {
+        "samples": 256,
+        "bits": 7,
+        "peak": 52,
+        "sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "RMS_PCM": 14.746159457635063,
+        "WAV_sha256": "187091dcbe98047b636b146490d4a0078f0e41744df1c1e4738012a7ae5776ca"
+      },
+      "motor": {
+        "samples": 1024,
+        "bits": 3,
+        "peak": 3,
+        "sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "RMS_PCM": 0.8860904299223641,
+        "WAV_sha256": "e12bfce6799629bfc7219f23579eb58a0400de11f6ec5a82868cffb640186d8f"
+      }
+    },
+    "sources_immutable": true,
+    "actual_Amstrad_drive_verified": false,
+    "HD_model": "IBMulator generic HDD seek asset, not established ST225/MFM",
+    "floppy_model": "recorded Panasonic JU-475-5 acoustic burst, not independently identified as single step",
+    "licensed_derivatives": {
+      "floppy_and_motor": "Andres del Campo / RetroDriveSounds, CC-BY-4.0, modified as above",
+      "HD": "Marco Bortolin / IBMulator distribution, GPL-3.0-or-later, resampled/trimmed/quantized"
+    }
+  },
+  "RTL_license": "MIT",
+  "asset_licenses": {
+    "floppy_motor": "CC-BY-4.0, Andres del Campo / RetroDriveSounds",
+    "HD": "GPL-3.0-or-later distribution, Marco Bortolin / IBMulator"
+  },
+  "original_machine_acoustics_verified": false,
+  "proprietary_machine_firmware_included": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-24",
+  "component": "palimDriveSound",
+  "baseline_revision": "f7beeb0e4af57d1627f7abc30cba8308c183e5d2",
+  "summary": "Step events at the 500 kbit/s data rate.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": false,
+  "files": {
+    "rtl/palim_fdc765_step_events.sv": {
+      "before_sha256": "491ffd26aec4a9dd31139760cd9a3cafc99179c9885fe4f3e0d111a845b89197",
+      "after_sha256": "c853d7ebd01fa75746ca7fc63709ead17bd6fb77cf72ee52acdf817bc6d036eb",
+      "reason": "Input rate_500: the step rate unit at 500 kbit/s is 1 ms."
+    },
+    "sim/step_events_test.cpp": {
+      "before_sha256": "0b56f05e0bfef2e06944d4439413a1716c98a090eea3d292d8940b2b83a0a637",
+      "after_sha256": "3be8c90ffaea872b5808baa7cc0213d2977d8c143ff24f6ac6d8269f0990f44b",
+      "reason": "Both data rates."
+    },
+    "docs/interface.md": {
+      "before_sha256": "a711d5c7335bb731aeea540c193e7e0c69d428850d79318c0e8915721b464d46",
+      "after_sha256": "a1e83309db891f6ad3ea009ee700869726e85c1a34d7b26125aff03abb2b538f",
+      "reason": "The new input."
+    },
+    "component.json": {
+      "before_sha256": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+      "after_sha256": "ff5412d7d6611123a6aebcd31e3a342770e77b845fb0201ee9c230508dcb7424",
+      "reason": "Negative control step-rate."
+    }
+  }
+}

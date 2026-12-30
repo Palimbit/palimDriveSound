@@ -1,0 +1,72 @@
+{
+  "sample_rate": 12000,
+  "FIR_taps": 96,
+  "cutoff_Hz": 4800,
+  "floppy_window_start_frame_48k": 42405,
+  "floppy_window_start_seconds": 0.8834375,
+  "floppy_envelope": "exp(-i/110),2sample attack,16sample fadeout",
+  "motor_start_seconds": 3.2,
+  "motor_crossfade_samples": 64,
+  "source_intake_sha256": "6280c654d95bf018767f513ece8645b31248f37038b6e47094e3751127555dbc",
+  "records": {
+    "floppy": {
+      "samples": 512,
+      "bits": 7,
+      "peak": 52,
+      "sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+      "RMS_PCM": 7.065403164363659,
+      "WAV_sha256": "13edadef8836780b5e0845a97c693b03a47e5f3a6a80839c837f097762f695f5"
+    },
+    "hd": {
+      "samples": 256,
+      "bits": 7,
+      "peak": 52,
+      "sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+      "RMS_PCM": 14.746159457635063,
+      "WAV_sha256": "187091dcbe98047b636b146490d4a0078f0e41744df1c1e4738012a7ae5776ca"
+    },
+    "motor": {
+      "samples": 1024,
+      "bits": 3,
+      "peak": 3,
+      "sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+      "RMS_PCM": 0.8860904299223641,
+      "WAV_sha256": "e12bfce6799629bfc7219f23579eb58a0400de11f6ec5a82868cffb640186d8f"
+    },
+    "floppy35": {
+      "samples": 512,
+      "bits": 7,
+      "peak": 52,
+      "sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+      "RMS_PCM": 7.765986535849776,
+      "WAV_sha256": "023a79d10391d859aab60d0f85fb31d8f827d1394f3983df9c22d284f5337665"
+    },
+    "motor35": {
+      "samples": 1024,
+      "bits": 3,
+      "peak": 3,
+      "sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db",
+      "RMS_PCM": 0.9529969176235566,
+      "WAV_sha256": "9cbcb01ca297d4e6782a4099b947dd206325d1093bfe111e10770d8c4ec516e3"
+    }
+  },
+  "sources_immutable": true,
+  "actual_Amstrad_drive_verified": false,
+  "HD_model": "IBMulator generic HDD seek asset, not established ST225/MFM",
+  "floppy_model": "recorded Panasonic JU-475-5 acoustic burst, not independently identified as single step",
+  "set_35": {
+    "source": "retro35/ami_bios_post_test_disk_and_ms_dos_71_setup_load.wav",
+    "drive": "Alps Electric DF354H148F, 3.5-inch 1.44 MB",
+    "floppy35_window_start_frame_48k": 227615,
+    "floppy35_window_start_seconds": 4.741979166666667,
+    "floppy35_envelope": "exp(-i/150),2sample attack,16sample fadeout",
+    "motor35_start_seconds": 5.9,
+    "motor35_crossfade_samples": 64,
+    "model": "recorded isolated head step of a 3.5-inch 1.44 MB drive reading a disk; not a 720K drive of a specific machine"
+  },
+  "licensed_derivatives": {
+    "floppy_and_motor": "Andres del Campo / RetroDriveSounds, CC-BY-4.0, modified as above",
+    "floppy35_and_motor35": "Andres del Campo / RetroDriveSounds, CC-BY-4.0, modified as above",
+    "HD": "Marco Bortolin / IBMulator distribution, GPL-3.0-or-later, resampled/trimmed/quantized"
+  }
+}

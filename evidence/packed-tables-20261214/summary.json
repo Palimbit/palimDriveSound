@@ -1,0 +1,64 @@
+{
+  "schema": "palimbit-component-evidence-v1",
+  "date": "2026-12-14",
+  "component": "palimDriveSound",
+  "change": "Sound tables packed into two shared read-only memories.",
+  "simulation": {
+    "suites_passed": [
+      "pcm",
+      "pcm-525-drives",
+      "pcm-35",
+      "pcm-both",
+      "steps",
+      "pcm-tail"
+    ],
+    "negative_controls_detected": [
+      "gain",
+      "step-latch",
+      "pcm-tail-drop",
+      "drive-type"
+    ],
+    "differential": {
+      "description": "Verilator bench running the previous player (revision 33c0408) and the packed player side by side in the three set configurations (5.25 only, 3.5 only, both) with random steps, seeks, motor, drive types, volumes, enable and reset; sample_out compared on every clock.",
+      "clocks": 60000000,
+      "clocks_with_nonzero_output_both_sets": 26563710,
+      "mismatches": 0,
+      "verilator": "5.050"
+    }
+  },
+  "synthesis": {
+    "tool": "Quartus Prime Lite 21.1, standalone player, EP4CE22F17C8, map and fit only, no timing claim",
+    "previous": {
+      "one_set": {
+        "logic_elements": 169,
+        "m9k": 3
+      },
+      "both_sets": {
+        "logic_elements": 249,
+        "m9k": 5
+      }
+    },
+    "packed": {
+      "set_525_only": {
+        "logic_elements": 202,
+        "m9k": 2,
+        "memory_bits": 8448
+      },
+      "set_35_only": {
+        "logic_elements": 201,
+        "m9k": 2,
+        "memory_bits": 8448
+      },
+      "both_sets": {
+        "logic_elements": 293,
+        "m9k": 3,
+        "memory_bits": 15104
+      }
+    }
+  },
+  "physical_hardware_validated": false,
+  "sources_sha256": {
+    "rtl/palim_drive_sound_pcm.sv": "e8e88f7b823bc09f8cbd0e4f4c62b09254e7496aa45ab6a0afe168d85ded7e48",
+    "rtl/palim_drive_sound_floppy.sv": "9dc59c0fc993e8c5a6487c99bf90945d67345a7db2e2412b73ae4db5185459c8"
+  }
+}

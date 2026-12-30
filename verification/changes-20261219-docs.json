@@ -1,0 +1,16 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-19",
+  "component": "palimDriveSound",
+  "baseline_revision": "ec2399ad778ac3636d1c69ac146cb576b73a091f",
+  "summary": "Release 0.1.0 documentation: README says the project is not affiliated with Amstrad, Panasonic or Alps. No source, table or behaviour change.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": false,
+  "files": {
+    "README.md": {
+      "before_sha256": "8ad0df5eb602cef6e87f5b4d09bc5ad81c05c2c73f5064da1e1d7aeaf3373c18",
+      "after_sha256": "679a5e66a614b71e067972fc77457e216c587e2eab2eee332bafa3942fdc0c2f",
+      "reason": "Adds the not-affiliated line for Amstrad, Panasonic and Alps."
+    }
+  }
+}

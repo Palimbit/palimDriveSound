@@ -1,0 +1,32 @@
+{
+  "schema": "palimbit-component-tests-v1",
+  "component": "palimDriveSound",
+  "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+  "passed": true,
+  "physical_hardware_validated": false,
+  "firmware_used": false,
+  "tests": [
+    {
+      "suite": "steps",
+      "parameters": {},
+      "negative": "step-latch",
+      "passed": true,
+      "observation": null,
+      "source_sha256": {
+        "rtl/palim_drive_sound_pcm.sv": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+        "rtl/palim_drive_sound_floppy.sv": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+        "rtl/palim_fdc765_step_events.sv": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+        "sim/step_events_test.cpp": "1bfa1b67279fddb5e8b9ec003e596877ffa902516c209d5e4d88692a34785fcc",
+        "component.json": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+        "ORIGIN.json": "52e61da2b10c1a38bc5d703d05416894f195393cc29f90b806a3dee8b5ae4738",
+        "tools/run_tests.py": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+        "assets/floppy.hex": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+        "assets/hd.hex": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+        "assets/motor.hex": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+        "assets/floppy35.hex": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+        "assets/motor35.hex": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+      },
+      "result_sha256": "7091fe34e5313e50e744c7107abd8a195fcbd09b0f642729fa2f702c97fd0297"
+    }
+  ]
+}

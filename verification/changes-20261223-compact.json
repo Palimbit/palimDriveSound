@@ -1,0 +1,41 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-23",
+  "component": "palimDriveSound",
+  "baseline_revision": "6e5a079545dd03b74f3fc5323e04a4fe9d915761",
+  "summary": "Compact player added in commit b99015e; this record was written on 2026-12-24.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": false,
+  "files": {
+    "README.md": {
+      "before_sha256": "679a5e66a614b71e067972fc77457e216c587e2eab2eee332bafa3942fdc0c2f",
+      "after_sha256": "8c7ceb1e218bbd6d1c9ef9f7903b9ff276560315e3aba4fc6eb8b3da5670c61d",
+      "reason": "Description of the compact player."
+    },
+    "assets/compact35.hex": {
+      "before_sha256": null,
+      "after_sha256": "ddfff5f196e805dc60d2c20b4ac7d4c14d441513f5babecd9221fbf47f2dd536",
+      "reason": "Packed 3.5-inch table."
+    },
+    "assets/compact525.hex": {
+      "before_sha256": null,
+      "after_sha256": "b5dd9568ab8e8a0f11a864d35c4bd6a96c0b06fece1d00934fea35cf129a218d",
+      "reason": "Packed 5.25-inch table."
+    },
+    "rtl/palim_drive_sound_compact.sv": {
+      "before_sha256": null,
+      "after_sha256": "638e7a3a4232ae00e7bc22283289cc8ba3248ddffa3c0ab6769557a040974c2a",
+      "reason": "Player for small devices."
+    },
+    "sim/compact_diff_tb.sv": {
+      "before_sha256": null,
+      "after_sha256": "11d1a32c26d0f33b89e32b342abbbb88626ae75ac0fc24f02a326aea47122296",
+      "reason": "Comparison with palim_drive_sound_pcm."
+    },
+    "tools/pack_compact.py": {
+      "before_sha256": null,
+      "after_sha256": "03a08ec96e78b9e67da10bfa10f17aeb6cf1417ec25cc74863a1c5346ee006a9",
+      "reason": "Packs the tables."
+    }
+  }
+}

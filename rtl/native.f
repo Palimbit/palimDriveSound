@@ -1,0 +1,3 @@
+rtl/palim_drive_sound_pcm.sv
+rtl/palim_drive_sound_floppy.sv
+rtl/palim_fdc765_step_events.sv

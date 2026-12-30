@@ -1,0 +1,141 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-14",
+  "component": "palimDriveSound",
+  "baseline_revision": "888947e4c057fa859c5ac4d256bcee538cc9d34a",
+  "summary": "3.5-inch floppy sound set (Alps DF354H148F recordings by Andres del Campo, CC-BY-4.0), set selection by parameter and drive type per drive at runtime.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": true,
+  "files": {
+    "NOTICE.md": {
+      "before_sha256": "aa9f9806673627b3a127627c550802c51126207d3a519eda9f8b97b0ea68963e",
+      "after_sha256": "359b6ce34aabd88e8690b4b299b7de97a2f220efa49b369e95f3d9a40005f875",
+      "reason": "Credits and modifications of the 3.5-inch tables."
+    },
+    "README.md": {
+      "before_sha256": "cfdcad7752647ec80462a3851efba1d1fafb36b13623e1870f6a60fd34f8bc76",
+      "after_sha256": "a804c4f4b51883e93db7d7ef688b41145e41e3b8182d2bc0ed811bc5372ddde2",
+      "reason": "Sound sets, drive types, table sizes and credits."
+    },
+    "assets/ATTRIBUTION.txt": {
+      "before_sha256": "d3ec6ed33a16bb388481fdd22727b7020aff9eaf178fac58b85f971ff7ef102f",
+      "after_sha256": "4da915e61aae17e2d4761a8a3b83b312bb3461ed00e5c57a276fe94377df4ba3",
+      "reason": "Credit of the 3.5-inch tables added."
+    },
+    "assets/floppy35.hex": {
+      "before_sha256": null,
+      "after_sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+      "reason": "Derived 3.5-inch step table; tools/make_assets.py reproduces it."
+    },
+    "assets/motor35.hex": {
+      "before_sha256": null,
+      "after_sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db",
+      "reason": "Derived 3.5-inch motor table; tools/make_assets.py reproduces it."
+    },
+    "assets/recipe.json": {
+      "before_sha256": "cb3c312801ad25276bcb109de7a42118ea7434243bb7dd291ca10d1c5249711b",
+      "after_sha256": "00bf2cb8911a30aabc36913a47bb61c29bedca62026d795c6355bdc80f7a32a4",
+      "reason": "Recipe of the 3.5-inch tables added; 5.25-inch and HD tables unchanged."
+    },
+    "assets/source/provenance.json": {
+      "before_sha256": "07f2866c196a9489614434d67de8d921f38b4f526f42a572cfd2fe41cf33daf1",
+      "after_sha256": "6280c654d95bf018767f513ece8645b31248f37038b6e47094e3751127555dbc",
+      "reason": "Intake entry of the 3.5-inch recording."
+    },
+    "assets/source/retro35/ami_bios_post_test_disk_and_ms_dos_71_setup_load.wav": {
+      "before_sha256": null,
+      "after_sha256": "3dc96215749302b5e28bc1d3fa7aaf843b3e8c922b5753c8a8fe993d6252eafe",
+      "reason": "Unchanged original recording (Alps DF354H148F, RetroDriveSounds revision 88a3fd4, CC-BY-4.0)."
+    },
+    "component.json": {
+      "before_sha256": "b043a0beffd47e865bc1be9307d7e6ed7ec57fcb8b8115cb04ed14c38e8cd84e",
+      "after_sha256": "91b0ab654827f5afe0d8f022b639d851e188b95d2617a7ced8913d287b1845c8",
+      "reason": "New RTL file, tables, suites and negative control."
+    },
+    "docs/interface.md": {
+      "before_sha256": "38223a8389e20dc587e366af5ddaa781a26b54e2403445278a1e395a33f6c2b2",
+      "after_sha256": "cd80040f8d23a1c34ff23826bf18f07f8d02200a0f483b34841043dbecfbf0cb",
+      "reason": "Contract of the sound sets and drive-type inputs."
+    },
+    "evidence/drive-35-20261214/negative-drive-type.json": {
+      "before_sha256": null,
+      "after_sha256": "e623c4e64650338e300d9f26bd856aa83af52350a645cef80a0627e7c12b8d47",
+      "reason": "Test and negative-control summaries of this change."
+    },
+    "evidence/drive-35-20261214/negative-gain.json": {
+      "before_sha256": null,
+      "after_sha256": "3ffb7b847877f18d2b35397d9dd330170c6ea3e9a08bdc70f98ee2274b69ae70",
+      "reason": "Test and negative-control summaries of this change."
+    },
+    "evidence/drive-35-20261214/negative-pcm-tail-drop.json": {
+      "before_sha256": null,
+      "after_sha256": "63b22a3960a795667589bcdda4fea4e5f3b10212257ad9f129ab1dd6c0e053d7",
+      "reason": "Test and negative-control summaries of this change."
+    },
+    "evidence/drive-35-20261214/negative-step-latch.json": {
+      "before_sha256": null,
+      "after_sha256": "a5ec9d09674f1d4b2b24ebd545500bcaed8d8e514b65a065d205fcc9adeb341a",
+      "reason": "Test and negative-control summaries of this change."
+    },
+    "evidence/drive-35-20261214/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "621ceefd0a3f0077e2e4f454563e3ac067b6daa1fc45e6e10a92e21bef488fda",
+      "reason": "Test and negative-control summaries of this change."
+    },
+    "rtl/all.f": {
+      "before_sha256": "2a113774ccffc6037fabec2493238fcb8dc506266f99c009efa3f3f6867fea4f",
+      "after_sha256": "b7dff136dc7c1d945c5f6afe4494466062b5b993c30e1fddc1155e8b1d85cadb",
+      "reason": "Sound sets by parameter, drive type per drive, per-drive step events."
+    },
+    "rtl/native.f": {
+      "before_sha256": "2a113774ccffc6037fabec2493238fcb8dc506266f99c009efa3f3f6867fea4f",
+      "after_sha256": "b7dff136dc7c1d945c5f6afe4494466062b5b993c30e1fddc1155e8b1d85cadb",
+      "reason": "Sound sets by parameter, drive type per drive, per-drive step events."
+    },
+    "rtl/palim_drive_sound_floppy.sv": {
+      "before_sha256": null,
+      "after_sha256": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+      "reason": "Sound sets by parameter, drive type per drive, per-drive step events."
+    },
+    "rtl/palim_drive_sound_pcm.sv": {
+      "before_sha256": "02c7ffc63edeafb9e0f7b568029e9b11dcce586380e433e70429ba13cce1b785",
+      "after_sha256": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+      "reason": "Sound sets by parameter, drive type per drive, per-drive step events."
+    },
+    "rtl/palim_fdc765_step_events.sv": {
+      "before_sha256": "7c93562b2c091f267b4dc43f2a0c6b089c2f4dabb843938c559c2faf15c9056b",
+      "after_sha256": "6f11c480d2b037fb73c81b44ae9a58a292d6165f78a0cc1a489d4bf71efe6b14",
+      "reason": "Sound sets by parameter, drive type per drive, per-drive step events."
+    },
+    "sim/drive_type_test.cpp": {
+      "before_sha256": null,
+      "after_sha256": "35417ec1a16ebc6cf357fcedb5229b0fe6ecc02e0663142488d94629fb3564c8",
+      "reason": "Regression of the drive-type selection and per-drive step events."
+    },
+    "sim/step_events_test.cpp": {
+      "before_sha256": "66b62b0bb04ff8d06815c24d2ac448fd65fe03258ccac94b20fd832a9944d576",
+      "after_sha256": "1bfa1b67279fddb5e8b9ec003e596877ffa902516c209d5e4d88692a34785fcc",
+      "reason": "Regression of the drive-type selection and per-drive step events."
+    },
+    "tools/check_release.py": {
+      "before_sha256": "4ca0d9129c2b53f4cc9c546c6ebce4f5860819ee0c38746a5c4930ebb9de0bdb",
+      "after_sha256": "589a60211a11248258a9c61b8ee8145aa2ef499cac0a0ed3138f10146f3171f6",
+      "reason": "Follows the chain through later change records."
+    },
+    "tools/make_assets.py": {
+      "before_sha256": "59d27b6013d9df3bcaa2fd41a8cd42af7dbcba966fef6deb7ae12b768d4e7d25",
+      "after_sha256": "6527cc21ac5cad2d2d829b6f6375a6a12113d20b002a2366c9b6260b2026541b",
+      "reason": "Builds the 3.5-inch tables with the same filters as the 5.25-inch set."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "81d9b400218d42814826544c80a4456002ac60b0d871c94d829472195352e97c",
+      "after_sha256": "7516ae9c1167381c8138cd4d37ba52b817a7ecb0d6353deed36c51a45309fe3b",
+      "reason": "Follows the chain through later change records."
+    },
+    "tools/run_tests.py": {
+      "before_sha256": "f6c6c7331553c984c70deb599ead51a907faab4414fed66e1389688634ac918a",
+      "after_sha256": "5ea7cf30279be7ba079e5bdd4731f2f88f2a13eb63eedbbf75567a0269211129",
+      "reason": "Per-suite C++ defines."
+    }
+  }
+}

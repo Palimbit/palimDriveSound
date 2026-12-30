@@ -1,0 +1,36 @@
+{
+  "schema": "palimbit-component-change-v1",
+  "date": "2026-12-14",
+  "component": "palimDriveSound",
+  "baseline_revision": "33c040897c021bd98c2178a3ff51a08bf926b7e4",
+  "summary": "Sound tables packed into two shared memories: one set in two block RAMs, both sets in three; samples unchanged.",
+  "publication_authorized": false,
+  "new_third_party_audio_requires_owner_admission": false,
+  "files": {
+    "README.md": {
+      "before_sha256": "a804c4f4b51883e93db7d7ef688b41145e41e3b8182d2bc0ed811bc5372ddde2",
+      "after_sha256": "8ad0df5eb602cef6e87f5b4d09bc5ad81c05c2c73f5064da1e1d7aeaf3373c18",
+      "reason": "Table sizes and block counts after packing."
+    },
+    "docs/interface.md": {
+      "before_sha256": "cd80040f8d23a1c34ff23826bf18f07f8d02200a0f483b34841043dbecfbf0cb",
+      "after_sha256": "343cab492029fe95fe834ed6143814dfbf2e03588bd1b931e9f9d6988c584659",
+      "reason": "Shared memory layout and read order."
+    },
+    "evidence/packed-tables-20261214/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "c0932886738a542d5d2c5165c64196ca371b5c8d942fbe45079d014c4959cbae",
+      "reason": "Simulation, differential and synthesis evidence for the packed tables."
+    },
+    "rtl/palim_drive_sound_floppy.sv": {
+      "before_sha256": "28fbffc712d66e2191cea02ccc813fc66972b5c14283a1da37ce27eb59dd7fc3",
+      "after_sha256": "9dc59c0fc993e8c5a6487c99bf90945d67345a7db2e2412b73ae4db5185459c8",
+      "reason": "Set player takes its table entries from the shared memories."
+    },
+    "rtl/palim_drive_sound_pcm.sv": {
+      "before_sha256": "6bd10422747f23729d1bf47663178517035d262784d3d4f8e858631c5e5199b3",
+      "after_sha256": "e8e88f7b823bc09f8cbd0e4f4c62b09254e7496aa45ab6a0afe168d85ded7e48",
+      "reason": "Tables of both sets and the hard disk held in two shared memories read in turn; identical samples, fewer block RAMs."
+    }
+  }
+}
